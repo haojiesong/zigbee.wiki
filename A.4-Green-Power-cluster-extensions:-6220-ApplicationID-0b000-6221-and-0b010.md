@@ -330,4 +330,113 @@ A dash (-) indicates that there is no default mapping to a ZigBee cluster; N/A i
   <td>StepColor</td>
   <td></td>
 </tr>
+
+<tr>
+  <td>0x4C – 0x4F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+
+<tr>
+  <td>0x50</td>
+  <td>Lock Door</td>
+  <td>Door Lock</td>
+  <td>Lock Door</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>0x51</td>
+  <td>Unlock Door</td>
+  <td>Door Lock</td>
+  <td>Unlock Door</td>
+  <td>N/A</td>
+</tr>
+
+<tr>
+  <td>0x52 – 0x5F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+
+<tr>
+  <td>0x60</td>
+  <td>Press 1 of 1</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x61</td>
+  <td>Release 1 of 1</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x62</td>
+  <td>Press 1 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x63</td>
+  <td>Release 1 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x64</td>
+  <td>Press 2 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x65</td>
+  <td>Release 2 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x66</td>
+  <td>Short press 1 of 1</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x67</td>
+  <td>Short press 1 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+<tr>
+  <td>0x67</td>
+  <td>Short press 2 of 2</td>
+  <td colspan="3">N/A</td>
+</tr>
+
+<tr>
+  <td>0x69 - 0x6F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+<tr>
+  <td>0x70 - 0x9F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+
+<tr>
+  <td>0xA0</td>
+  <td>Attribute reporting</td>
+  <td>Copied from the triggering GPD command</td>
+  <td>ZCL Report attributes command</td>
+  <td>Copied from the triggering GPD command</td>
+</tr>
+<tr>
+  <td>0xA1</td>
+  <td>Manufacturer-specific attribute reporting</td>
+  <td>Copied from the triggering GPD command</td>
+  <td>ZCL Report attributes command</td>
+  <td>Copied from the triggering GPD command</td>
+</tr>
+<tr>
+  <td>0xA2</td>
+  <td>Multi-cluster reporting</td>
+  <td>Copied from the triggering GPD command</td>
+  <td>ZCL Report attributes command</td>
+  <td>Copied from the triggering GPD command</td>
+</tr>
+<tr>
+  <td>0xA3</td>
+  <td>Manufacturer-specific multicluster reporting</td>
+  <td>Copied from the triggering GPD command</td>
+  <td>ZCL Report attributes command</td>
+  <td>Copied from the triggering GPD command</td>
+</tr>
 </table>
