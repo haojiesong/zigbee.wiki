@@ -177,4 +177,157 @@ A dash (-) indicates that there is no default mapping to a ZigBee cluster; N/A i
   <td colspan="4">Reserved</td>
 </tr>
 
+<tr>
+  <td>0x30</td>
+  <td>Move Up</td>
+  <td>Level Control</td>
+  <td>Move Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x31</td>
+  <td>Move Down</td>
+  <td>Level Control</td>
+  <td>Move Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x32</td>
+  <td>Step Up</td>
+  <td>Level Control</td>
+  <td>Step Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x33</td>
+  <td>Step Down</td>
+  <td>Level Control</td>
+  <td>Step Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x34</td>
+  <td>Level Control/Stop</td>
+  <td>Level Control</td>
+  <td>Stop</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>0x35</td>
+  <td>Move Up (with On/Off)</td>
+  <td>Level Control</td>
+  <td>Move Up (with On/Off)</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x36</td>
+  <td>Move Down (with On/Off)</td>
+  <td>Level Control</td>
+  <td>Move Down (with On/Off)</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x37</td>
+  <td>Step Up (with On/Off)</td>
+  <td>Level Control</td>
+  <td>Step Up (with On/Off)</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x38</td>
+  <td>Step Down (with On/Off)</td>
+  <td>Level Control</td>
+  <td>Step Down (with On/Off)</td>
+  <td></td>
+</tr>
+
+<tr>
+  <td>0x39 – 0x3F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+
+<tr>
+  <td>0x40</td>
+  <td>Move Hue Stop</td>
+  <td>Color Control</td>
+  <td>Move Hue</td>
+  <td>Stop</td>
+</tr>
+<tr>
+  <td>0x41</td>
+  <td>Move Hue Up</td>
+  <td>Color Control</td>
+  <td>Move Hue Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x42</td>
+  <td>Move Hue Down</td>
+  <td>Color Control</td>
+  <td>Move Hue Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x43</td>
+  <td>Step Hue Up</td>
+  <td>Color Control</td>
+  <td>Step Hue Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x44</td>
+  <td>Step Hue Down</td>
+  <td>Color Control</td>
+  <td>Step Hue Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x45</td>
+  <td>Move Saturation Stop</td>
+  <td>Color Control</td>
+  <td>Move Saturation</td>
+  <td>Stop</td>
+</tr>
+<tr>
+  <td>0x46</td>
+  <td>Move Saturation Up</td>
+  <td>Color Control</td>
+  <td>Move Saturation Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x47</td>
+  <td>Move Saturation Down</td>
+  <td>Color Control</td>
+  <td>Move Saturation Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x48</td>
+  <td>Step Saturation Up</td>
+  <td>Color Control</td>
+  <td>Step Saturation Up</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x49</td>
+  <td>Step Saturation Down</td>
+  <td>Color Control</td>
+  <td>Step Saturation Down</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x4A</td>
+  <td>Move Color</td>
+  <td>Color Control</td>
+  <td>Move Color</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0x4B</td>
+  <td>StepColor</td>
+  <td>Color Control</td>
+  <td>StepColor</td>
+  <td></td>
+</tr>
 </table>
