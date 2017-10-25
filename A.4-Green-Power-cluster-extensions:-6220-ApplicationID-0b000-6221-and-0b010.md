@@ -1,3 +1,5 @@
+A dash (-) indicates that there is no default mapping to a ZigBee cluster; N/A indicates that there is no corresponding ZigBee functionality.  
+
 <table>
 <tr>
   <th colspan="2">GPD command</th>
@@ -119,24 +121,24 @@
   <td>GroupID, SceneID = 4</td>
 </tr>
 <tr>
-<td>0x1D</td>
-<td>Store Scene 5</td>
-<td>Scenes</td>
-<td>Store Scene</td>
-<td>GroupID, SceneID = 5</td>
+  <td>0x1D</td>
+  <td>Store Scene 5</td>
+  <td>Scenes</td>
+  <td>Store Scene</td>
+  <td>GroupID, SceneID = 5</td>
 </tr>
 <tr>
 <td>0x1E</td>
-<td>Store Scene 6</td>
-<td>Scenes</td>
-<td>Store Scene</td>
-<td>GroupID, SceneID = 6</td>
+  <td>Store Scene 6</td>
+  <td>Scenes</td>
+  <td>Store Scene</td>
+  <td>GroupID, SceneID = 6</td>
 </tr>
 <tr>
-<td>0x1F</td>
-<td>Store Scene 7</td>
-<td>Scenes</td>
-<td>Store Scene</td>
-<td>GroupID, SceneID = 7</td>
+  <td>0x1F</td>
+  <td>Store Scene 7</td>
+  <td>Scenes</td>
+  <td>Store Scene</td>
+  <td>GroupID, SceneID = 7</td>
 </tr>
 </table>
