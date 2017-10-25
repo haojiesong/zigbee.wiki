@@ -141,4 +141,40 @@ A dash (-) indicates that there is no default mapping to a ZigBee cluster; N/A i
   <td>Store Scene</td>
   <td>GroupID, SceneID = 7</td>
 </tr>
+
+
+<tr>
+  <td>0x20</td>
+  <td>Off</td>
+  <td>On/Off</td>
+  <td>Off</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>0x21</td>
+  <td>On</td>
+  <td>On/Off</td>
+  <td>On</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>0x22</td>
+  <td>Toggle</td>
+  <td>On/Off</td>
+  <td>Toggle</td>
+  <td>N/A</td>
+</tr>
+
+<tr>
+  <td>0x23</td>
+  <td>Release</td>
+  <td colspan="3">-</td>
+</tr>
+
+
+<tr>
+  <td>0x24 – 0x2F</td>
+  <td colspan="4">Reserved</td>
+</tr>
+
 </table>
