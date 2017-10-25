@@ -1,7 +1,7 @@
 <table>
 <tr>
   <th colspan="2">GPD command</th>
-  <th colspan="2">Mapping to ZigBee</th>
+  <th colspan="3">Mapping to ZigBee</th>
 </tr>
 <tr>
 <th>CommandID</th>
