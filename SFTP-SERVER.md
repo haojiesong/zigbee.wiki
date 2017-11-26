@@ -1,3 +1,8 @@
+```
+@echo off
+java -Dprogram.name=sftpd -Dsftp.id=default -Dsftp.home=D:/sftpd -Dsftp.log=CONSOLE -jar sftpd.jar
+```
+
 ### Download
 ```
 curl -O -k -u test:test sftp://127.0.0.1/DOWNLOAD.md
