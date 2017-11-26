@@ -87,6 +87,9 @@ import org.apache.sshd.common.config.keys.BuiltinIdentities;
 import org.apache.sshd.common.config.keys.KeyUtils;
 import org.apache.sshd.common.file.FileSystemFactory;
 import org.apache.sshd.common.file.root.RootedFileSystemProvider;
+import org.apache.sshd.common.io.IoServiceFactory;
+import org.apache.sshd.common.io.mina.MinaServiceFactory;
+import org.apache.sshd.common.io.nio2.Nio2ServiceFactory;
 import org.apache.sshd.common.keyprovider.KeyPairProvider;
 import org.apache.sshd.common.keyprovider.MappedKeyPairProvider;
 import org.apache.sshd.common.mac.BuiltinMacs;
@@ -385,6 +388,20 @@ public class Server implements PasswordAuthenticator /*, PublickeyAuthenticator*
     public void start() {
         LOG.info("Starting");
         db = loadConfig();
+
+        // Setup provider
+        String provider = db.getProvider();
+        if (provider != null && !"".equals(provider)) {
+            if ("mina".equals(provider)) {
+                System.setProperty(IoServiceFactory.class.getName(), MinaServiceFactory.class.getName());
+            } else if ("nio2".endsWith(provider)) {
+                System.setProperty(IoServiceFactory.class.getName(), Nio2ServiceFactory.class.getName());
+            } else {
+                LOG.error("provider should be mina or nio2");
+                return;
+            }
+        }
+
         sshd = SshServer.setUpDefaultServer();
         LOG.info("SSHD " + sshd.getVersion());
         hackVersion();
@@ -477,6 +494,7 @@ public class Server implements PasswordAuthenticator /*, PublickeyAuthenticator*
         public static final String PROP_COMPRESS = "compress";
         public static final String PROP_DUMMY_SHELL = "dummyshell";
         public static final String PROP_MAX_PACKET_LENGTH = "maxPacketLength";
+        public static final String PROP_PROVIDER = "provider";
         // HtPasswd config
         public static final String PROP_HTPASSWD = BASE + "." + "htpasswd";
         public static final String PROP_HT_HOME = "homedirectory";
@@ -507,6 +525,10 @@ public class Server implements PasswordAuthenticator /*, PublickeyAuthenticator*
 
         public int getPort() {
             return Integer.parseInt(getValue(PROP_PORT));
+        }
+
+        public String getProvider() {
+            return getValue(PROP_PROVIDER);
         }
 
         public int getMaxPacketLength() {
